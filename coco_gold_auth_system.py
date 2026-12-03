@@ -264,7 +264,7 @@ AUTH_TEMPLATE = """
     {% if mode == 'login' %}
         <form method="POST" action="/login">
             <label>Username or Email</label>
-            <input type="text" name="identifier" placeholder="admin or nd8888934@gmail.com" required>
+            <input type="text" name="identifier" placeholder="admin or user@example.com" required>
             <label>Password</label>
             <input type="password" name="password" placeholder="Enter password" required>
             <button type="submit">Sign In</button>
@@ -272,11 +272,7 @@ AUTH_TEMPLATE = """
         <div class="switch-link">
             Need a staff account? <a href="/register">Register User</a>
         </div>
-        <div class="hint-box">
-            <strong>Owner Demo Account:</strong><br>
-            Login: <code>nd8888934@gmail.com</code> (or <code>admin</code>)<br>
-            Password: <code>CocoGold@2026</code>
-        </div>
+        
     {% else %}
         <form method="POST" action="/register">
             <label>Full Name</label>
